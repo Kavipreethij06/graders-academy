@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graders Academy - Admin Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="white" opacity="0.12"/><path d="M7 12h10M7 8h10M7 16h6" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/></svg>
+        </div>
+        Graders Academy
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#" class="active" data-section="dashboard"><span>🏠</span> Dashboard</a>
+        <a href="#" data-section="courses"><span>📚</span> Courses</a>
+        <a href="#" data-section="students"><span>🎓</span> Students</a>
+        <a href="#" data-section="reports"><span>📊</span> Reports</a>
+        <a href="#" data-section="settings"><span>⚙️</span> Settings</a>
+      </nav>
+
+      <div style="margin-top:auto">
+        <div class="muted">Logged in as</div>
+        <div style="margin-top:6px; font-weight:600">Admin</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="card" id="container">
+        <div class="hero" id="heroSection">
+          <h2>Welcome to Graders Academy Admin</h2>
+          <p class="muted">Manage courses, students and reports from one clean interface. Secure admin access protects your academy data.</p>
+
+          <div class="features">
+            <div class="feature">Manage Courses</div>
+            <div class="feature">Student Profiles</div>
+            <div class="feature">Automated Reports</div>
+            <div class="feature">Settings & Roles</div>
+          </div>
+
+          <div style="margin-top:18px; color:var(--muted); font-size:13px">Demo credentials: <strong>admin@example.com</strong> / <strong>Admin@123</strong></div>
+        </div>
+
+        <div class="login" id="loginSection">
+          <h3>Admin Login</h3>
+          <form id="loginForm" onsubmit="return false">
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="admin@example.com" required />
+            </div>
+            <div style="margin-top:12px">
+              <label for="password">Password</label>
+              <input id="password" type="password" placeholder="Enter password" required />
+            </div>
+
+            <div class="row" style="justify-content:space-between; margin-top:14px">
+              <div>
+                <label style="display:flex; gap:8px; align-items:center"><input id="remember" type="checkbox" /> <span class="small muted">Remember me</span></label>
+              </div>
+              <div class="small muted">Forgot password?</div>
+            </div>
+
+            <div style="margin-top:14px; display:flex; gap:8px;">
+              <button class="btn" id="loginBtn">Sign in</button>
+              <button class="btn secondary" id="demoBtn" type="button">Autofill Demo</button>
+            </div>
+
+            <div id="error" class="error hide"></div>
+          </form>
+
+          <div style="margin-top:18px; font-size:13px; color:var(--muted)">Still need help? Contact <a href="mailto:support@gradersacademy.example" style="color:var(--accent); text-decoration:none">support@gradersacademy.example</a></div>
+        </div>
+
+        <div class="dashboard hide" id="dashboardSection" style="grid-column:1/-1;">
+          <div class="topbar">
+            <div>
+              <strong id="dashTitle">Dashboard</strong>
+              <div class="muted small">Overview & quick actions</div>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center">
+              <button class="btn secondary" id="profileBtn">Profile</button>
+              <button class="btn" id="logoutBtn">Logout</button>
+            </div>
+          </div>
+
+          <div class="cards">
+            <div class="card-mini">
+              <div class="small muted">Active Courses</div>
+              <div style="font-size:20px; font-weight:700">24</div>
+            </div>
+            <div class="card-mini">
+              <div class="small muted">Enrolled Students</div>
+              <div style="font-size:20px; font-weight:700">1,482</div>
+            </div>
+            <div class="card-mini">
+              <div class="small muted">Pending Reports</div>
+              <div style="font-size:20px; font-weight:700">3</div>
+            </div>
+          </div>
+
+          <table class="table" style="margin-top:18px; background:transparent; width:100%">
+            <thead style="border-bottom:1px solid rgba(255,255,255,0.04)">
+              <tr><th>Student</th><th>Course</th><th>Status</th><th>Progress</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Asha Kumar</td><td>Web Development</td><td>Active</td><td>72%</td></tr>
+              <tr><td>Ravi Patel</td><td>Data Science</td><td>Active</td><td>54%</td></tr>
+              <tr><td>Neha Singh</td><td>UI/UX</td><td>Pending</td><td>12%</td></tr>
+            </tbody>
+          </table>
+
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
